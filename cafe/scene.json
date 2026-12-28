@@ -1,0 +1,27 @@
+{
+  "desktop": {
+    "aspectRatio": "16/9",
+    "width": 1920,
+    "height": 1080,
+    "background": "bg-desktop.webp",
+    "counterForeground": {
+      "src": "fg-counter-desktop.webp",
+      "heightPercent": 45.3704
+    },
+    "warmFilter": "brightness(0.92) contrast(0.98) sepia(0.11) saturate(0.96)"
+  },
+  "mobile": {
+    "aspectRatio": "9/16",
+    "width": 1152,
+    "height": 2048,
+    "background": "bg-mobile.webp",
+    "counterForeground": {
+      "src": "fg-counter-mobile.webp",
+      "heightPercent": 43.3594
+    },
+    "floorBottomPercent": 15.04,
+    "behindCounter": true,
+    "showFloorGuide": false,
+    "warmFilter": "brightness(0.93) contrast(0.98) sepia(0.11) saturate(0.96)"
+  }
+}

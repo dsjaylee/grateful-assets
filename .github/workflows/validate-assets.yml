@@ -1,0 +1,27 @@
+name: Validate Assets
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate asset schema, files, and size limits
+        run: npm run validate
+      - name: Build unified manifest.json
+        run: npm run build
+      - name: Upload built manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: grateful-assets-manifest
+          path: dist/manifest.json

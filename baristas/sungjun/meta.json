@@ -1,0 +1,68 @@
+{
+  "id": "sungjun",
+  "enabled": true,
+  "order": 2,
+  "name": "김성준",
+  "role": "헤드 바리스타",
+  "tagline": "차분하고 든든하게 하루의 리듬을 잡아주는 바리스타",
+  "specialty": "에스프레소 · 콜드브루",
+  "accentColor": "emerald",
+  "shift": {
+    "defaultStart": "14:00",
+    "defaultEnd": "23:00",
+    "userEditable": true
+  },
+  "stage": {
+    "frameWidth": 520,
+    "frameHeight": 1280,
+    "bodyRatio": 0.8156,
+    "bottomPaddingRatio": 0.0531,
+    "placement": {
+      "mobile": {
+        "scale": 64,
+        "heightPercent": 65.7,
+        "xPercent": 53.5,
+        "yOffsetPercent": -4.0
+      },
+      "desktop": {
+        "scale": 64,
+        "xPercent": 61.5,
+        "yOffsetPercent": 0
+      }
+    }
+  },
+  "media": {
+    "portrait": "idle-full-poster.webp",
+    "idle": {
+      "webm": "idle-full.webm",
+      "poster": "idle-full-poster.webp",
+      "sprite": {
+        "src": "idle-full-sprite.webp",
+        "frameWidth": 176,
+        "frameHeight": 434,
+        "cols": 12,
+        "rows": 6,
+        "totalFrames": 72,
+        "fps": 7.5
+      }
+    },
+    "reactions": {
+      "tap": null,
+      "order": null,
+      "gratitude": null
+    }
+  },
+  "copy": {
+    "greetings": [
+      "반갑습니다, 감사벨 카페입니다. 오늘 기분에 어울리는 한 잔 추천해 드릴까요?",
+      "잠깐 카운터 앞에서 쉬어가시죠. 바쁜 하루일수록 잠깐의 여유가 필요하니까요.",
+      "오늘 고마웠던 일 하나만 떠올려 봐도 하루가 꽤 달라집니다. 편하게 들려주세요."
+    ],
+    "orderReplyTemplate": "{menuName} 좋은 선택입니다. 가장 맛있는 밸런스로 바로 내려드릴게요.",
+    "gratitudeReplies": [
+      "멋진 기록이네요. 이렇게 하나씩 쌓인 감사들이 결국 가장 든든한 힘이 됩니다.",
+      "감사벨이 기분 좋게 울렸네요. 오늘 하루 정말 수고 많으셨습니다.",
+      "차분하게 하루를 돌아보는 시간이 참 좋습니다. 내일도 좋은 리듬으로 이어지길 응원할게요."
+    ]
+  }
+}
